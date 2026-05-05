@@ -1,0 +1,14 @@
+C:\Users\Andre\source\repos\Cassino\Cassino\obj\Debug\net8.0\Cassino.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Andre\source\repos\Cassino\Cassino\obj\Debug\net8.0\Cassino.AssemblyInfoInputs.cache
+C:\Users\Andre\source\repos\Cassino\Cassino\obj\Debug\net8.0\Cassino.AssemblyInfo.cs
+C:\Users\Andre\source\repos\Cassino\Cassino\obj\Debug\net8.0\Cassino.csproj.CoreCompileInputs.cache
+C:\Users\Andre\source\repos\Cassino\Cassino\bin\Debug\net8.0\Cassino.exe
+C:\Users\Andre\source\repos\Cassino\Cassino\bin\Debug\net8.0\Cassino.deps.json
+C:\Users\Andre\source\repos\Cassino\Cassino\bin\Debug\net8.0\Cassino.runtimeconfig.json
+C:\Users\Andre\source\repos\Cassino\Cassino\bin\Debug\net8.0\Cassino.dll
+C:\Users\Andre\source\repos\Cassino\Cassino\bin\Debug\net8.0\Cassino.pdb
+C:\Users\Andre\source\repos\Cassino\Cassino\obj\Debug\net8.0\Cassino.dll
+C:\Users\Andre\source\repos\Cassino\Cassino\obj\Debug\net8.0\refint\Cassino.dll
+C:\Users\Andre\source\repos\Cassino\Cassino\obj\Debug\net8.0\Cassino.pdb
+C:\Users\Andre\source\repos\Cassino\Cassino\obj\Debug\net8.0\Cassino.genruntimeconfig.cache
+C:\Users\Andre\source\repos\Cassino\Cassino\obj\Debug\net8.0\ref\Cassino.dll
